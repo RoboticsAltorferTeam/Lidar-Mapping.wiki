@@ -1,0 +1,1 @@
+11-10 Managed to change the joystick controller button as desired. Still looking into the gyro drift issue.
