@@ -1,1 +1,2 @@
-11-10 Managed to change the joystick controller button as desired. Still looking into the gyro drift issue.
+* 11-10 Managed to change the joystick controller button as desired. Still looking into the gyro drift issue.
+* 17-10 Tried to merge the Lidar data with the position given by the odom. This was used to combine date from multiple Lidar frames.
